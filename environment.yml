@@ -1,0 +1,9 @@
+name: 1Dpellet
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - casadi>=3.6
+  - numpy
+  - scipy
+  - xarray

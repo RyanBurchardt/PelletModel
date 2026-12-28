@@ -1,0 +1,60 @@
+Copyright (c) 2026 Reinhold Burchardt. All rights reserved.
+
+This is NOT an open source license.
+
+"Software" means the source code, tests, reference values and documentation in
+this repository. "Author" means Reinhold Burchardt.
+
+1. PERMITTED USE
+
+   You may view the Software, and download and run an unmodified copy of it on
+   your own devices, for the sole purpose of evaluating the Author's work, for
+   example as part of a recruitment process.
+
+2. RESERVED RIGHTS
+
+   Any other use requires the prior written consent of the Author. In
+   particular, without such consent you may not
+
+   a) use the Software, or results produced with it, for commercial purposes;
+   b) use the Software, or results produced with it, for academic purposes,
+      including research, teaching, theses and publications;
+   c) modify the Software or create derivative works based on it;
+   d) copy, publish, distribute, sublicense or sell the Software or parts of it.
+
+3. RIGHTS THAT REMAIN UNAFFECTED
+
+   This license does not limit rights that you have under mandatory law, nor the
+   rights that the GitHub Terms of Service grant to other GitHub users for
+   public repositories (viewing and forking within GitHub).
+
+4. THIRD-PARTY CONTENT
+
+   The Author claims no rights in the scientific equations, models and
+   correlations implemented in the Software. They originate from the
+   publications cited in the source code and in the readme. Libraries used by
+   the Software are not part of it and are subject to their own licenses.
+
+5. NO WARRANTY
+
+   The Software is a work sample. It is provided free of charge and "as is",
+   without warranty of any kind, express or implied, including but not limited
+   to correctness, accuracy, completeness, fitness for a particular purpose and
+   non-infringement. The Software may contain errors. It contains fictitious
+   data, and its results describe no real substance, catalyst or process. It
+   must not be used for the design, operation or safety assessment of equipment
+   or processes. Any use is at your own risk.
+
+6. LIMITATION OF LIABILITY
+
+   To the extent permitted by law, the Author is not liable for any damages
+   arising from the Software, its use, the inability to use it, or its results.
+
+   This does not limit liability for intent or gross negligence, for injury to
+   life, body or health, or any other liability that cannot be excluded or
+   limited under mandatory law.
+
+7. SEVERABILITY
+
+   If a provision of this license is invalid, the remaining provisions stay in
+   effect.
